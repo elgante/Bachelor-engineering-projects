@@ -2,7 +2,7 @@
 #### Here you will find exercises, projects that were conducted as part of studying at VIA University College 
 _(Tip: Ctrl/Cmd + Click to open in a new tab)_
 ## Ba Eng Project: self-care Expo app "Catico"
-Hey, traveler! <!-- [I am officially deployed!](https://self-care-app-v2-1-nzzl.vercel.app) 
+Hey, traveler! <!--[I am officially deployed!](https://self-care-app-v2-1-nzzl.vercel.app) 
 - Just a heads-up: I’m currently living on free-tier services, so it might take a moment for the server and database to wake up. 
 
 I’m also still being polished 🤩, so stay tuned for more updates soon.-->
